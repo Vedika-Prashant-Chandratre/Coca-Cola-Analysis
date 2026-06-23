@@ -14,7 +14,7 @@ The analysis was performed using:
 - Google Colab
 
 ---
-<img width="888" height="498" alt="image" src="https://github.com/user-attachments/assets/1afb9a46-3520-4dda-876c-2baba82d33e1" />
+<img width="1357" height="668" alt="Screenshot 2026-06-22 213731" src="https://github.com/user-attachments/assets/866e9c61-b8ac-4b58-80ac-c13832165f03" />
 
 ## Business Problem
 
